@@ -317,3 +317,7 @@ PRODUCT_PACKAGES += \
     DriftVaneForlornSignalOverlay \
     DriftVaneForlornSystemUIOverlay \
     DriftVaneForlornWiFiOverlay
+
+# DriftVaneOS: lock screen clocks
+PRODUCT_PACKAGES += \
+    DriftVaneClocks
