@@ -12,7 +12,7 @@ PRODUCT_PACKAGES += \
     Etar \
     Profiles \
     Recorder \
-    Twelve
+    Seedvault
 
 ifneq ($(PRODUCT_NO_CAMERA),true)
 PRODUCT_PACKAGES += \
