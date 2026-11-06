@@ -321,3 +321,6 @@ PRODUCT_PACKAGES += \
 # DriftVaneOS: lock screen clocks
 PRODUCT_PACKAGES += \
     DriftVaneClocks
+
+# DriftVaneOS: status bar icon and battery styles
+include vendor/lineage/config/driftvane_iconpacks.mk
