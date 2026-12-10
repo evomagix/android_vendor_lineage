@@ -1,0 +1,12 @@
+//
+// SPDX-FileCopyrightText: The CustomOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+// FaintUI signal icons by DrDisagree, from crDroid android_vendor_themes (AxThemeStore).
+//
+
+runtime_resource_overlay {
+    name: "CustomIconFaintUISignalSystemUI",
+    certificate: "platform",
+    product_specific: true,
+}
