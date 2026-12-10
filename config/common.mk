@@ -307,20 +307,20 @@ include vendor/lineage/config/version.mk
 -include $(WORKSPACE)/build_env/image-auto-bits.mk
 -include vendor/lineage/config/partner_gms.mk
 
-# DriftVaneOS: preinstalled apps
+# CustomOS: preinstalled apps
 PRODUCT_PACKAGES += \
     AlexLMP \
     Hachigram
 
-# DriftVaneOS: Forlorn status bar icons (by DrDisagree, via crDroid)
+# CustomOS: Forlorn status bar icons (by DrDisagree, via crDroid)
 PRODUCT_PACKAGES += \
-    DriftVaneForlornSignalOverlay \
-    DriftVaneForlornSystemUIOverlay \
-    DriftVaneForlornWiFiOverlay
+    CustomForlornSignalOverlay \
+    CustomForlornSystemUIOverlay \
+    CustomForlornWiFiOverlay
 
-# DriftVaneOS: lock screen clocks
+# CustomOS: lock screen clocks
 PRODUCT_PACKAGES += \
-    DriftVaneClocks
+    CustomClocks
 
-# DriftVaneOS: status bar icon and battery styles
-include vendor/lineage/config/driftvane_iconpacks.mk
+# CustomOS: status bar icon and battery styles
+include vendor/lineage/config/custom_iconpacks.mk

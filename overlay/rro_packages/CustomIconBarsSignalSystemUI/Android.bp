@@ -1,0 +1,12 @@
+//
+// SPDX-FileCopyrightText: The CustomOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+// Bars signal icons by Advaith Bhat, from crDroid android_vendor_themes (AxThemeStore).
+//
+
+runtime_resource_overlay {
+    name: "CustomIconBarsSignalSystemUI",
+    certificate: "platform",
+    product_specific: true,
+}

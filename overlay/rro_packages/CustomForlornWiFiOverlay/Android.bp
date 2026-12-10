@@ -1,0 +1,12 @@
+//
+// SPDX-FileCopyrightText: The CustomOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+// Forlorn wifi icons by DrDisagree, from crDroid's android_vendor_themes.
+//
+
+runtime_resource_overlay {
+    name: "CustomForlornWiFiOverlay",
+    certificate: "platform",
+    product_specific: true,
+}
