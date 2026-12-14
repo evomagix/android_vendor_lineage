@@ -324,3 +324,12 @@ PRODUCT_PACKAGES += \
 
 # CustomOS: status bar icon and battery styles
 include vendor/lineage/config/custom_iconpacks.mk
+
+# Reduce verbose system log overhead in production builds
+PRODUCT_PRODUCT_PROPERTIES += \
+    log.tag.SQLiteLog=S \
+    log.tag.WifiHAL=S \
+    log.tag.Sensors=S \
+    log.tag.InputMethodManager=S \
+    log.tag.stats_log=S \
+    log.tag.libprocessgroup=S
