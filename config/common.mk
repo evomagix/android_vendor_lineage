@@ -309,8 +309,8 @@ include vendor/lineage/config/version.mk
 
 # CustomOS: preinstalled apps
 PRODUCT_PACKAGES += \
-    AlexLMP \
-    Hachigram
+    EchoMusic \
+    Telegram
 
 # CustomOS: Forlorn status bar icons (by DrDisagree, via crDroid)
 PRODUCT_PACKAGES += \

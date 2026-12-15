@@ -1,0 +1,19 @@
+//
+// SPDX-FileCopyrightText: CustomOS
+// SPDX-License-Identifier: Apache-2.0
+//
+// EchoMusic player, preinstalled in CustomOS.
+// Keeps its own signature (presigned), so updates install over it normally.
+//
+
+android_app_import {
+    name: "EchoMusic",
+    apk: "EchoMusic.apk",
+    presigned: true,
+    preprocessed: true,
+    skip_preprocessed_apk_checks: true,
+    product_specific: true,
+    dex_preopt: {
+        enabled: false,
+    },
+}
