@@ -155,8 +155,16 @@ PRODUCT_PACKAGES += \
     LineageSettingsProvider \
     Updater
 
+# Auto-generate CustomOS build changelog (preserves mtime when unchanged)
+_CUSTOMOS_CHANGELOG_DEV := $(if $(LINEAGE_BUILD),$(LINEAGE_BUILD),$(patsubst lineage_%,%,$(TARGET_PRODUCT)))
+_CUSTOMOS_CHANGELOG_GEN := $(shell python3 vendor/lineage/build/tools/generate_changelog.py \
+    --out vendor/lineage/prebuilt/generated/CustomOS_Changelog.txt \
+    --device "$(_CUSTOMOS_CHANGELOG_DEV)" \
+    --days 14 2>/dev/null || true)
+
 PRODUCT_COPY_FILES += \
-    vendor/lineage/prebuilt/common/etc/init/init.lineage-updater.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/init.lineage-updater.rc
+    vendor/lineage/prebuilt/common/etc/init/init.lineage-updater.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/init.lineage-updater.rc \
+    vendor/lineage/prebuilt/generated/CustomOS_Changelog.txt:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/CustomOS_Changelog.txt
 
 # Config
 PRODUCT_PACKAGES += \
