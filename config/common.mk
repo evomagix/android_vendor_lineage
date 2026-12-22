@@ -318,6 +318,7 @@ include vendor/lineage/config/version.mk
 # CustomOS: preinstalled apps
 PRODUCT_PACKAGES += \
     EchoMusic \
+    OptimizationEngine \
     Telegram
 
 # CustomOS: Forlorn status bar icons (by DrDisagree, via crDroid)
