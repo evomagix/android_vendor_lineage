@@ -343,6 +343,9 @@ include vendor/lineage/config/custom_iconpacks.mk
 # Basic Call Recorder (BCR v3.12)
 $(call inherit-product-if-exists, vendor/bcr/bcr.mk)
 
+# Additional Monochrome Themed Icons (MistOS ThemeIcons)
+$(call inherit-product-if-exists, vendor/google/overlays/ThemeIcons/config.mk)
+
 # Reduce verbose system log overhead in production builds
 PRODUCT_PRODUCT_PROPERTIES += \
     log.tag.SQLiteLog=S \
