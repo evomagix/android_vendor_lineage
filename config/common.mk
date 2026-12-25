@@ -350,6 +350,10 @@ $(call inherit-product-if-exists, vendor/google/overlays/ThemeIcons/config.mk)
 PRODUCT_PACKAGES += \
     OmniStyle
 
+# Paranoid Sense FaceUnlock (fallback when hardware Face HAL is absent)
+PRODUCT_PACKAGES += \
+    FaceUnlock
+
 # Reduce verbose system log overhead in production builds
 PRODUCT_PRODUCT_PROPERTIES += \
     log.tag.SQLiteLog=S \
