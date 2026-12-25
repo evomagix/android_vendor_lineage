@@ -354,6 +354,15 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     FaceUnlock
 
+# Optional DeviceAsWebcam support (opt-in via TARGET_BUILD_DEVICE_AS_WEBCAM)
+ifeq ($(TARGET_BUILD_DEVICE_AS_WEBCAM),true)
+PRODUCT_PACKAGES += \
+    DeviceAsWebcam
+
+PRODUCT_VENDOR_PROPERTIES += \
+    ro.usb.uvc.enabled=true
+endif
+
 # Reduce verbose system log overhead in production builds
 PRODUCT_PRODUCT_PROPERTIES += \
     log.tag.SQLiteLog=S \
