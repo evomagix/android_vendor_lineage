@@ -155,6 +155,12 @@ PRODUCT_PACKAGES += \
     LineageSettingsProvider \
     Updater
 
+# Aurora-AOSP Android 17 apps & open-source Pixel lockscreen clock plugins
+$(call inherit-product-if-exists, packages/apps/SystemUIClocks/clocks.mk)
+PRODUCT_PACKAGES += \
+    GameSpace \
+    AxThemeStore
+
 # Auto-generate CustomOS build changelog (preserves mtime when unchanged)
 _CUSTOMOS_CHANGELOG_DEV := $(if $(LINEAGE_BUILD),$(LINEAGE_BUILD),$(patsubst lineage_%,%,$(TARGET_PRODUCT)))
 _CUSTOMOS_CHANGELOG_GEN := $(shell python3 vendor/lineage/build/tools/generate_changelog.py \
