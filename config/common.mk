@@ -346,6 +346,10 @@ $(call inherit-product-if-exists, vendor/bcr/bcr.mk)
 # Additional Monochrome Themed Icons (MistOS ThemeIcons)
 $(call inherit-product-if-exists, vendor/google/overlays/ThemeIcons/config.mk)
 
+# OmniStyle QS Header Image Packs
+PRODUCT_PACKAGES += \
+    OmniStyle
+
 # Reduce verbose system log overhead in production builds
 PRODUCT_PRODUCT_PROPERTIES += \
     log.tag.SQLiteLog=S \
