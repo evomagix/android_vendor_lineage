@@ -700,6 +700,16 @@ function lineagerebase() {
 }
 
 function mka() {
+    if [ -n "$TARGET_PRODUCT" ] && [ -f "$ANDROID_BUILD_TOP/vendor/lineage/build/tools/generate_changelog.py" ]; then
+        local _cl_dev="${TARGET_PRODUCT#lineage_}"
+        local _py3="$ANDROID_BUILD_TOP/prebuilts/build-tools/linux-x86/bin/py3-cmd"
+        [ -x "$_py3" ] || _py3="python3"
+        "$_py3" "$ANDROID_BUILD_TOP/vendor/lineage/build/tools/generate_changelog.py" \
+            --top "$ANDROID_BUILD_TOP" \
+            --out "$ANDROID_BUILD_TOP/vendor/lineage/prebuilt/generated/CustomOS_Changelog.txt" \
+            --device "$_cl_dev" \
+            --days 14 || true
+    fi
     m "$@"
 }
 

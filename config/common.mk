@@ -162,11 +162,15 @@ PRODUCT_PACKAGES += \
     AxThemeStore
 
 # Auto-generate CustomOS build changelog (preserves mtime when unchanged)
+# Note: host `python3` is Forbidden by Soong path_interposer; use in-tree py3-cmd.
 _CUSTOMOS_CHANGELOG_DEV := $(if $(LINEAGE_BUILD),$(LINEAGE_BUILD),$(patsubst lineage_%,%,$(TARGET_PRODUCT)))
-_CUSTOMOS_CHANGELOG_GEN := $(shell python3 vendor/lineage/build/tools/generate_changelog.py \
+_CUSTOMOS_PY3 := $(firstword $(wildcard prebuilts/build-tools/*/bin/py3-cmd))
+ifneq ($(_CUSTOMOS_PY3),)
+_CUSTOMOS_CHANGELOG_GEN := $(shell $(_CUSTOMOS_PY3) vendor/lineage/build/tools/generate_changelog.py \
     --out vendor/lineage/prebuilt/generated/CustomOS_Changelog.txt \
     --device "$(_CUSTOMOS_CHANGELOG_DEV)" \
     --days 14 2>/dev/null || true)
+endif
 
 PRODUCT_COPY_FILES += \
     vendor/lineage/prebuilt/common/etc/init/init.lineage-updater.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/init.lineage-updater.rc \
