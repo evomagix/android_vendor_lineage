@@ -4,6 +4,10 @@ $(call inherit-product, vendor/lineage/config/common.mk)
 # Include Google Pixel audio files and defaults
 $(call inherit-product-if-exists, vendor/google/sounds/config.mk)
 
+# Include Lineage audio files
+include vendor/lineage/config/lineage_audio.mk
+$(call inherit-product, vendor/lineage/audio/audio.mk)
+
 # Apps
 PRODUCT_PACKAGES += \
     AvatarPicker \
