@@ -173,6 +173,7 @@ PRODUCT_PACKAGES += \
 # Aurora-AOSP Android 17 apps & open-source Pixel lockscreen clock plugins
 $(call inherit-product-if-exists, packages/apps/SystemUIClocks/clocks.mk)
 PRODUCT_PACKAGES += \
+    CustomSettings \
     GameSpace \
     AxThemeStore
 
