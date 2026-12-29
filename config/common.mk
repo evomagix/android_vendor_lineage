@@ -79,6 +79,21 @@ endif
 PRODUCT_COPY_FILES += \
     vendor/lineage/config/permissions/lineage-sysconfig.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/sysconfig/lineage-sysconfig.xml
 
+# Tracker Shield signature & resolver host tables (VoltageOS)
+PRODUCT_COPY_FILES += \
+    vendor/lineage/privacy/tracker-db/trackers.sqlite:$(TARGET_COPY_OUT_SYSTEM)/etc/tracker-shield/trackers.sqlite \
+    vendor/lineage/privacy/tracker-db/hosts.txt:$(TARGET_COPY_OUT_SYSTEM)/etc/tracker-resolver/hosts.txt
+
+# Native AppDataBackup with Swift Backup support (VoltageOS)
+PRODUCT_PACKAGES += \
+    AppDataBackup
+
+PRODUCT_ARTIFACT_PATH_REQUIREMENT_ALLOWED_LIST += \
+    system/etc/tracker-shield/trackers.sqlite \
+    system/etc/tracker-resolver/hosts.txt \
+    system/priv-app/AppDataBackup/% \
+    system/etc/permissions/privapp-permissions-appbackup.xml
+
 # Lineage-specific init rc file
 PRODUCT_COPY_FILES += \
     vendor/lineage/prebuilt/common/etc/init/init.lineage-system_ext.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/init.lineage-system_ext.rc
