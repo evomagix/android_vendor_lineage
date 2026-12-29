@@ -175,7 +175,8 @@ $(call inherit-product-if-exists, packages/apps/SystemUIClocks/clocks.mk)
 PRODUCT_PACKAGES += \
     CustomSettings \
     GameSpace \
-    AxThemeStore
+    AxThemeStore \
+    Mahout
 
 # Auto-generate CustomOS build changelog (preserves mtime when unchanged)
 # Note: host `python3` is Forbidden by Soong path_interposer; use in-tree py3-cmd.
