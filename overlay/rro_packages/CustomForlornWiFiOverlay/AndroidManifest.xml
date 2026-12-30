@@ -9,7 +9,6 @@
     package="org.custom.overlay.forlorn.wifi">
 
     <overlay
-        android:isStatic="true"
         android:priority="50"
         android:targetPackage="android" />
 </manifest>

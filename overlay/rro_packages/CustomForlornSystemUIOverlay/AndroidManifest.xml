@@ -9,7 +9,6 @@
     package="org.custom.overlay.forlorn.systemui">
 
     <overlay
-        android:isStatic="true"
         android:priority="50"
         android:targetPackage="com.android.systemui" />
 </manifest>
