@@ -153,12 +153,7 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     framework_compatibility_matrix.lineage.xml
 
-# Lineage packages
-ifeq ($(PRODUCT_IS_ATV),)
-PRODUCT_PACKAGES += \
-    ExactCalculator \
-    Jelly
-endif
+# Lineage packages (ExactCalculator replaced by CustomCalc; Jelly retired)
 
 ifeq ($(PRODUCT_IS_AUTOMOTIVE),)
 PRODUCT_PACKAGES += \
@@ -175,6 +170,11 @@ $(call inherit-product-if-exists, packages/apps/SystemUIClocks/clocks.mk)
 PRODUCT_PACKAGES += \
     CustomSettings \
     CustomFiles \
+    CustomCalc \
+    CustomClock \
+    CustomRecorder \
+    CustomNotes \
+    CustomMail \
     GameSpace \
     AxThemeStore \
     Mahout

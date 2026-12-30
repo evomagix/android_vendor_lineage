@@ -6,12 +6,10 @@ PRODUCT_SIZE := full
 # Include GoogleSansFlex font
 $(call inherit-product-if-exists, external/google-fonts/google-sans-flex/fonts.mk)
 
-# Apps
+# Apps (Camelot retired -> CustomFiles PDF viewer; Recorder replaced by CustomRecorder)
 PRODUCT_PACKAGES += \
-    Camelot \
     Etar \
     Profiles \
-    Recorder \
     Seedvault
 
 ifneq ($(PRODUCT_NO_CAMERA),true)
