@@ -8,12 +8,11 @@ $(call inherit-product-if-exists, vendor/google/sounds/config.mk)
 include vendor/lineage/config/lineage_audio.mk
 $(call inherit-product, vendor/lineage/audio/audio.mk)
 
-# Apps (Glimpse replaced by CustomGallery)
+# Apps (Glimpse->CustomGallery, LatinIME->CustomIME)
 PRODUCT_PACKAGES += \
     AvatarPicker \
     Backgrounds \
-    Canvas \
-    LatinIME
+    Canvas
 
 ifeq ($(PRODUCT_TYPE), go)
 PRODUCT_PACKAGES += \

@@ -181,6 +181,7 @@ PRODUCT_PACKAGES += \
     CustomGallery \
     CustomMusic \
     CustomMessages \
+    CustomIME \
     GameSpace \
     AxThemeStore \
     Mahout

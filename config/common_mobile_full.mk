@@ -29,6 +29,4 @@ PRODUCT_PACKAGES += \
 # Fonts
 include packages/overlays/Lineage/fonts/fonts.mk
 
-# Include Lineage LatinIME dictionaries
-PRODUCT_PACKAGE_OVERLAYS += vendor/lineage/overlay/dictionaries
-PRODUCT_ENFORCE_RRO_EXCLUDED_OVERLAYS += vendor/lineage/overlay/dictionaries
+# Lineage LatinIME dictionaries retired (LatinIME replaced by CustomIME)
