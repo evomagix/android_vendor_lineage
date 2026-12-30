@@ -173,8 +173,9 @@
          should also be non-empty.-->
     <string name="config_rawContactsLocalAccountType" translatable="false">com.android.contacts</string>
 
-    <!-- CustomOS Expressive Suite: default Dialer & System Contacts roles -->
+    <!-- CustomOS Expressive Suite: default Dialer, SMS & System Contacts roles -->
     <string name="config_defaultDialer" translatable="false">com.customos.dialer</string>
+    <string name="config_defaultSms" translatable="false">com.customos.messages</string>
     <string name="config_systemContacts" translatable="false">com.customos.contacts</string>
 
     <!-- Name of the font family to use in the default lockscreen clock -->

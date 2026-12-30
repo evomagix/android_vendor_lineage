@@ -177,6 +177,10 @@ PRODUCT_PACKAGES += \
     CustomMail \
     CustomContacts \
     CustomDialer \
+    CustomCalendar \
+    CustomGallery \
+    CustomMusic \
+    CustomMessages \
     GameSpace \
     AxThemeStore \
     Mahout

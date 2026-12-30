@@ -6,9 +6,8 @@ PRODUCT_SIZE := full
 # Include GoogleSansFlex font
 $(call inherit-product-if-exists, external/google-fonts/google-sans-flex/fonts.mk)
 
-# Apps (Camelot retired -> CustomFiles PDF viewer; Recorder replaced by CustomRecorder)
+# Apps (Camelot->CustomFiles, Etar->CustomCalendar, Recorder->CustomRecorder)
 PRODUCT_PACKAGES += \
-    Etar \
     Profiles \
     Seedvault
 

@@ -11,9 +11,8 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     apns-conf.xml
 
-# Telephony packages
+# Telephony packages (messaging replaced by CustomMessages)
 PRODUCT_PACKAGES += \
-    messaging \
     Stk
 
 # Tethering - allow without requiring a provisioning app
