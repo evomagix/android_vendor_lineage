@@ -175,6 +175,8 @@ PRODUCT_PACKAGES += \
     CustomRecorder \
     CustomNotes \
     CustomMail \
+    CustomContacts \
+    CustomDialer \
     GameSpace \
     AxThemeStore \
     Mahout
