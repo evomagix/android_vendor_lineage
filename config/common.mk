@@ -174,6 +174,7 @@ PRODUCT_PACKAGES += \
 $(call inherit-product-if-exists, packages/apps/SystemUIClocks/clocks.mk)
 PRODUCT_PACKAGES += \
     CustomSettings \
+    CustomFiles \
     GameSpace \
     AxThemeStore \
     Mahout
