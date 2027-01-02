@@ -1,0 +1,20 @@
+//
+// SPDX-FileCopyrightText: 2026 CustomOS
+// SPDX-License-Identifier: Apache-2.0
+//
+
+android_library {
+    name: "customos-media3-exoplayer",
+    sdk_version: "current",
+    min_sdk_version: "23",
+    manifest: "AndroidManifest.xml",
+    static_libs: [
+        "androidx.media3.media3-exoplayer",
+        "androidx.media3.media3-exoplayer-dash",
+        "androidx.media3.media3-datasource",
+        "androidx.media3.media3-common",
+    ],
+    visibility: [
+        "//packages/apps/CustomMusic:__subpackages__",
+    ],
+}

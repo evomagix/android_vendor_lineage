@@ -182,6 +182,11 @@ PRODUCT_PACKAGES += \
     CustomMessages \
     CustomIME \
     CustomUpdater \
+    CustomWeather \
+    CustomDrop \
+    CustomWallet \
+    CustomVault \
+    CustomScan \
     GameSpace \
     AxThemeStore \
     Mahout
